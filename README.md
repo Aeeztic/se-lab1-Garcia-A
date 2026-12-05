@@ -19,3 +19,14 @@ Python 3.14.2
 fd90a6deb021003d28f232fd2199a70348aa3d28
 x64
 ```
+
+## Reflection
+
+1. **What did the AI get right, and what did it get wrong or leave out?**
+   The AI wrote a working formula using `sum(grades) / len(grades)` that passed normal and single-item grade lists right away. It also set up the repository files and test structure cleanly. What it left out was the empty-list check, so passing `[]` caused a `ZeroDivisionError` instead of returning `0` as the lab required.
+
+2. **Why should you write tests before trusting AI-generated code?**
+   AI output often looks right at a quick glance, even when edge cases are broken. Writing your own tests first forces you to check the code against the actual rules you need, like handling an empty list. If a test fails, you catch the bug on your own machine before submitting or pushing broken work.
+
+3. **Why does it matter that your commits show your real name and email?**
+   Commit history links every change in a repository back to the person who made it, which is how instructors and teammates track contributions. Matching your Git email to your GitHub account also attaches those commits to your actual profile. In a team project, clear author info makes it easy to see who worked on which file when something breaks or needs review.
